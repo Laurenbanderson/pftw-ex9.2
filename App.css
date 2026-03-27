@@ -1,0 +1,74 @@
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: peachpuff;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin: 5px;
+}
+
+.submitButton {
+  margin: 20px;
+}
+
+label {
+  padding-right: 8px;
+}
+
+.white {
+  border: 3px solid white;
+  margin: 5px;
+  padding: 3px;
+  border-radius: 30px;
+}
+
+.brown {
+  border:3px solid saddlebrown;
+  margin: 5px;
+  padding: 3px;
+  border-radius: 30px;
+}
+
+.tan {
+  border: 3px solid tan;
+  margin: 5px;
+  padding: 3px;
+  border-radius: 30px;
+}
+
+.pink {
+  border: 3px solid palevioletred;
+  margin: 5px;
+  padding: 3px;
+  border-radius: 30px;
+}
+
+.green {
+  border: 3px solid green;
+  margin: 5px;
+  padding: 3px;
+  border-radius: 30px;
+}
+
+.error {
+  color: red;
+}
+
+.errorZip {
+  color: red;
+  margin: 0px;
+}
+
+.finishedForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
